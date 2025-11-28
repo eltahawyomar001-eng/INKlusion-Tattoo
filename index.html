@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INKlusion Tattoo - Professionelles Tattoo-Studio in Burghaun bei Fulda. Internationale Gastkünstler, Hypnose für ängstliche Kunden, einzigartige Tattoo-Kunst.">
+    <title>INKlusion Tattoo | Tattoo-Studio Burghaun bei Fulda</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome für Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <span class="logo-ink">INK</span><span class="logo-lusion">lusion</span>
+                <span class="logo-tattoo">Tattoo</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Über uns</a></li>
+                    <li class="nav__item"><a href="#gallery" class="nav__link">Galerie</a></li>
+                    <li class="nav__item"><a href="#hypnose" class="nav__link">Hypnose</a></li>
+                    <li class="nav__item"><a href="#artists" class="nav__link">Gastkünstler</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Kontakt</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="nav__social">
+                <a href="https://www.instagram.com/inklusion_tattoo/" target="_blank" rel="noopener noreferrer" class="nav__social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+            
+            <!-- Burger Menu Toggle -->
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero" id="home">
+            <!-- Hier Hintergrund-Video oder -Bild einsetzen -->
+            <div class="hero__bg">
+                <!-- Platzhalter für Video/Bild - ersetzen mit echtem Hintergrund -->
+                <div class="hero__overlay"></div>
+            </div>
+            
+            <div class="hero__content container">
+                <h1 class="hero__title animate-fadeInUp">
+                    Tätowieren ist unsere <span class="text-gradient">Leidenschaft</span>
+                </h1>
+                <p class="hero__subtitle animate-fadeInUp delay-1">
+                    Einzigartige Tattoo-Kunst in Burghaun bei Fulda
+                </p>
+                <div class="hero__buttons animate-fadeInUp delay-2">
+                    <a href="#contact" class="btn btn--primary">
+                        <i class="fas fa-calendar-check"></i> Termin buchen
+                    </a>
+                    <a href="#gallery" class="btn btn--outline">
+                        <i class="fas fa-images"></i> Galerie entdecken
+                    </a>
+                </div>
+                <div class="hero__badge animate-fadeInUp delay-3">
+                    <i class="fas fa-brain"></i>
+                    <span>Auch Hypnose-Sessions für ängstliche Kunden verfügbar</span>
+                </div>
+            </div>
+            
+            <a href="#about" class="hero__scroll">
+                <span>Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- ========== ÜBER UNS SECTION ========== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Willkommen bei</span>
+                    <h2 class="section__title">INKlusion Tattoo</h2>
+                </div>
+                
+                <div class="about__content">
+                    <div class="about__image-wrapper" data-aos="fade-right">
+                        <!-- Hier Bild des Gründers/Studios einsetzen -->
+                        <div class="about__image">
+                            <div class="about__image-placeholder">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Christoph Hillenbrand</span>
+                            </div>
+                        </div>
+                        <div class="about__image-decoration"></div>
+                    </div>
+                    
+                    <div class="about__text" data-aos="fade-left">
+                        <h3>Unsere Geschichte</h3>
+                        <p>
+                            INKlusion Tattoo wurde von <strong>Christoph Hillenbrand</strong> mit einer klaren Vision gegründet: 
+                            Jedem Menschen, unabhängig von Ängsten oder Vorbehalten, die Möglichkeit zu geben, 
+                            einzigartige Körperkunst zu erleben.
+                        </p>
+                        <p>
+                            Was uns besonders macht? Wir verbinden <strong>internationale Tattoo-Kunst</strong> mit 
+                            innovativen Methoden wie <strong>Hypnose für Angstpatienten</strong>. Regelmäßig begrüßen 
+                            wir Gastkünstler aus aller Welt, die verschiedene Stile und Techniken in unser Studio bringen.
+                        </p>
+                        <p>
+                            Bei uns steht nicht nur die Kunst im Vordergrund, sondern auch das Wohlbefinden 
+                            unserer Kunden. Höchste Hygienestandards und eine entspannte Atmosphäre sind für uns selbstverständlich.
+                        </p>
+                        <a href="#contact" class="btn btn--primary">
+                            <i class="fas fa-envelope"></i> Kontakt aufnehmen
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Feature Cards -->
+                <div class="about__features">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <h4 class="feature-card__title">International Artists</h4>
+                        <p class="feature-card__text">
+                            Regelmäßig Gastkünstler aus verschiedenen Ländern mit einzigartigen Stilen und Techniken.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4 class="feature-card__title">Hypnose für Angstpatienten</h4>
+                        <p class="feature-card__text">
+                            Innovative Methode zur Angstreduktion – entspannt und schmerzarm tätowiert werden.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="feature-card__title">Qualität & Hygiene</h4>
+                        <p class="feature-card__text">
+                            Höchste Standards bei Sterilisation und Materialien – Ihre Sicherheit ist uns wichtig.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GALERIE SECTION ========== -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Unsere Arbeiten</span>
+                    <h2 class="section__title">Galerie</h2>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div class="gallery__filters" data-aos="fade-up">
+                    <button class="gallery__filter active" data-filter="all">Alle</button>
+                    <button class="gallery__filter" data-filter="oldschool">Old School</button>
+                    <button class="gallery__filter" data-filter="realistic">Realistic</button>
+                    <button class="gallery__filter" data-filter="dotwork">Dotwork</button>
+                    <button class="gallery__filter" data-filter="blackwork">Blackwork</button>
+                    <button class="gallery__filter" data-filter="watercolor">Watercolor</button>
+                </div>
+                
+                <!-- Gallery Grid -->
+                <div class="gallery__grid" data-aos="fade-up">
+                    <!-- Hier Tattoo-Bilder einsetzen -->
+                    <div class="gallery__item" data-category="realistic">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Realistic Portrait</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Realistic</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="oldschool">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Traditional Rose</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Old School</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="dotwork">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Mandala Design</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Dotwork</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="blackwork">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Geometric Blackwork</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Blackwork</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="watercolor">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Watercolor Butterfly</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Watercolor</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="realistic">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Animal Portrait</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Realistic</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="oldschool">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Anchor Design</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Old School</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="dotwork">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Sacred Geometry</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Dotwork</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="blackwork">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Ornamental Sleeve</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Blackwork</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="watercolor">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Abstract Art</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Watercolor</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="realistic">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Portrait Study</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Realistic</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="oldschool">
+                        <div class="gallery__image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <span>Eagle Classic</span>
+                        </div>
+                        <div class="gallery__overlay">
+                            <span class="gallery__style">Old School</span>
+                            <button class="gallery__zoom" aria-label="Vollbild anzeigen">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery__cta" data-aos="fade-up">
+                    <a href="https://www.instagram.com/inklusion_tattoo/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                        <i class="fab fa-instagram"></i> Mehr auf Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== HYPNOSE SECTION ========== -->
+        <section class="hypnose section" id="hypnose">
+            <div class="hypnose__bg"></div>
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Innovativ & Entspannend</span>
+                    <h2 class="section__title">Hypnose-Tätowierung</h2>
+                </div>
+                
+                <div class="hypnose__content">
+                    <div class="hypnose__text" data-aos="fade-right">
+                        <h3>Entspannt zum Traumtattoo</h3>
+                        <p>
+                            Du wünschst dir ein Tattoo, aber die Angst vor Schmerzen hält dich zurück? 
+                            Bei INKlusion Tattoo bieten wir eine einzigartige Lösung: <strong>Hypnose-Sessions</strong> 
+                            speziell für ängstliche Kunden.
+                        </p>
+                        <p>
+                            Unsere zertifizierte Hypnose-Methode versetzt dich in einen tiefen Entspannungszustand, 
+                            in dem du die Tätowierung kaum spürst. So wird dein Tattoo-Erlebnis angenehm und stressfrei.
+                        </p>
+                        <ul class="hypnose__benefits">
+                            <li><i class="fas fa-check"></i> Reduzierte Schmerzwahrnehmung</li>
+                            <li><i class="fas fa-check"></i> Tiefe Entspannung während der Session</li>
+                            <li><i class="fas fa-check"></i> Ideal für große Projekte</li>
+                            <li><i class="fas fa-check"></i> Keine Medikamente notwendig</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">
+                            <i class="fas fa-info-circle"></i> Mehr erfahren
+                        </a>
+                    </div>
+                    
+                    <div class="hypnose__video" data-aos="fade-left">
+                        <!-- Hier Video-Platzhalter einsetzen -->
+                        <div class="hypnose__video-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Video: So funktioniert Hypnose-Tätowierung</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Accordion -->
+                <div class="hypnose__faq" data-aos="fade-up">
+                    <h3>Häufig gestellte Fragen</h3>
+                    
+                    <div class="accordion">
+                        <div class="accordion__item">
+                            <button class="accordion__header" aria-expanded="false">
+                                <span>Ist Hypnose sicher?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion__content">
+                                <p>
+                                    Ja, absolut! Hypnose ist ein natürlicher Zustand tiefer Entspannung. 
+                                    Du behältst jederzeit die Kontrolle und kannst die Hypnose jederzeit beenden. 
+                                    Es werden keine Medikamente oder Chemikalien verwendet.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion__item">
+                            <button class="accordion__header" aria-expanded="false">
+                                <span>Funktioniert Hypnose bei jedem?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion__content">
+                                <p>
+                                    Die meisten Menschen sind hypnotisierbar, wenn sie offen dafür sind. 
+                                    In einem Vorgespräch klären wir, ob Hypnose für dich geeignet ist 
+                                    und beantworten alle deine Fragen.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion__item">
+                            <button class="accordion__header" aria-expanded="false">
+                                <span>Was kostet eine Hypnose-Session?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion__content">
+                                <p>
+                                    Die Kosten variieren je nach Dauer und Umfang des Tattoos. 
+                                    Kontaktiere uns für ein individuelles Angebot. 
+                                    Die Hypnose-Begleitung wird zusätzlich zum Tattoo-Preis berechnet.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion__item">
+                            <button class="accordion__header" aria-expanded="false">
+                                <span>Muss ich mich vorbereiten?</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion__content">
+                                <p>
+                                    Komm ausgeschlafen und nüchtern zu deinem Termin. 
+                                    Vermeide Koffein am Tag der Session. 
+                                    Wir empfehlen bequeme Kleidung und eine positive Einstellung.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GASTKÜNSTLER SECTION ========== -->
+        <section class="artists section" id="artists">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Internationale Stars</span>
+                    <h2 class="section__title">Gastkünstler</h2>
+                </div>
+                
+                <p class="artists__intro" data-aos="fade-up">
+                    Bei INKlusion Tattoo begrüßen wir regelmäßig talentierte Künstler aus aller Welt. 
+                    Jeder bringt seinen eigenen Stil und seine Expertise mit – für einzigartige Tattoo-Erlebnisse.
+                </p>
+                
+                <!-- Artists Carousel/Timeline -->
+                <div class="artists__carousel" data-aos="fade-up">
+                    <button class="artists__nav artists__nav--prev" aria-label="Vorheriger Künstler">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="artists__track">
+                        <!-- Hier Künstler-Fotos einsetzen -->
+                        <div class="artist-card">
+                            <div class="artist-card__image">
+                                <div class="artist-card__placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="artist-card__flag">🇯🇵</div>
+                            </div>
+                            <div class="artist-card__info">
+                                <h4>Yuki Tanaka</h4>
+                                <span class="artist-card__country">Japan</span>
+                                <span class="artist-card__style">Japanese Traditional</span>
+                                <span class="artist-card__date">Dezember 2025</span>
+                            </div>
+                        </div>
+                        
+                        <div class="artist-card">
+                            <div class="artist-card__image">
+                                <div class="artist-card__placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="artist-card__flag">🇺🇸</div>
+                            </div>
+                            <div class="artist-card__info">
+                                <h4>Mike Rodriguez</h4>
+                                <span class="artist-card__country">USA</span>
+                                <span class="artist-card__style">Chicano Style</span>
+                                <span class="artist-card__date">Januar 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="artist-card">
+                            <div class="artist-card__image">
+                                <div class="artist-card__placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="artist-card__flag">🇵🇱</div>
+                            </div>
+                            <div class="artist-card__info">
+                                <h4>Anna Kowalski</h4>
+                                <span class="artist-card__country">Polen</span>
+                                <span class="artist-card__style">Realistic</span>
+                                <span class="artist-card__date">Februar 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="artist-card">
+                            <div class="artist-card__image">
+                                <div class="artist-card__placeholder">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="artist-card__flag">🇧🇷</div>
+                            </div>
+                            <div class="artist-card__info">
+                                <h4>Carlos Silva</h4>
+                                <span class="artist-card__country">Brasilien</span>
+                                <span class="artist-card__style">Neo Traditional</span>
+                                <span class="artist-card__date">März 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="artists__nav artists__nav--next" aria-label="Nächster Künstler">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="artists__cta" data-aos="fade-up">
+                    <p>Interesse an einem Termin mit unseren Gastkünstlern?</p>
+                    <a href="#contact" class="btn btn--primary">
+                        <i class="fas fa-calendar-alt"></i> Jetzt informieren
+                    </a>
+                    <a href="https://www.instagram.com/inklusion_tattoo/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                        <i class="fab fa-instagram"></i> Updates auf Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== KONTAKT SECTION ========== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Wir freuen uns auf dich</span>
+                    <h2 class="section__title">Kontakt & Buchung</h2>
+                </div>
+                
+                <div class="contact__content">
+                    <div class="contact__form-wrapper" data-aos="fade-right">
+                        <form class="contact__form" id="contact-form">
+                            <div class="form__group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Dein Name">
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="email">E-Mail *</label>
+                                <input type="email" id="email" name="email" required placeholder="deine@email.de">
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+49 123 456789">
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="date">Wunschdatum</label>
+                                <input type="date" id="date" name="date">
+                            </div>
+                            
+                            <div class="form__group form__group--full">
+                                <label for="message">Nachricht *</label>
+                                <textarea id="message" name="message" rows="5" required 
+                                    placeholder="Beschreibe dein Wunsch-Tattoo, Größe, Körperstelle..."></textarea>
+                            </div>
+                            
+                            <div class="form__group form__group--full">
+                                <label class="form__checkbox">
+                                    <input type="checkbox" name="privacy" required>
+                                    <span>Ich akzeptiere die <a href="#privacy">Datenschutzerklärung</a> *</span>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full">
+                                <i class="fas fa-paper-plane"></i> Nachricht senden
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact__info" data-aos="fade-left">
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact__card-content">
+                                <h4>Adresse</h4>
+                                <p>Josef-Schuchardt-Str. 12<br>36151 Burghaun</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact__card-content">
+                                <h4>Telefon</h4>
+                                <!-- Hier echte Telefonnummer einsetzen -->
+                                <p><a href="tel:+4966523456789">+49 6652 345 6789</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact__card-content">
+                                <h4>WhatsApp</h4>
+                                <!-- Hier echte WhatsApp-Nummer einsetzen -->
+                                <p><a href="https://wa.me/4966523456789" target="_blank">Jetzt schreiben</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact__card-content">
+                                <h4>Öffnungszeiten</h4>
+                                <p>
+                                    Mo - Fr: 10:00 - 19:00<br>
+                                    Sa: Nach Vereinbarung<br>
+                                    So: Geschlossen
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__social">
+                            <a href="https://www.instagram.com/inklusion_tattoo/" target="_blank" rel="noopener noreferrer" class="contact__social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <!-- Weitere Social Links hier hinzufügen -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Map -->
+                <div class="contact__map" data-aos="fade-up">
+                    <!-- Hier Google Map einbetten oder statische Karte einsetzen -->
+                    <div class="contact__map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <span>Google Maps - Josef-Schuchardt-Str. 12, 36151 Burghaun</span>
+                        <!-- Ersetzen mit: -->
+                        <!-- <iframe src="https://www.google.com/maps/embed?pb=..." allowfullscreen="" loading="lazy"></iframe> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#home" class="footer__logo">
+                        <span class="logo-ink">INK</span><span class="logo-lusion">lusion</span>
+                        <span class="logo-tattoo">Tattoo</span>
+                    </a>
+                    <p>Tätowieren ist unsere Leidenschaft.<br>Einzigartige Kunst in Burghaun bei Fulda.</p>
+                </div>
+                
+                <div class="footer__links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Über uns</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#hypnose">Hypnose</a></li>
+                        <li><a href="#artists">Gastkünstler</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__links">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="#privacy" id="privacy">Datenschutz</a></li>
+                        <li><a href="#imprint">Impressum</a></li>
+                        <li><a href="#agb">AGB</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__social">
+                    <h4>Folge uns</h4>
+                    <div class="footer__social-links">
+                        <a href="https://www.instagram.com/inklusion_tattoo/" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- Weitere Social Links hier hinzufügen -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 INKlusion Tattoo. Alle Rechte vorbehalten.</p>
+                <p>Made with <i class="fas fa-heart"></i> in Burghaun</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" aria-label="Schließen">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="lightbox__content">
+            <!-- Hier wird das Bild dynamisch eingefügt -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
