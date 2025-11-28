@@ -73,7 +73,7 @@ In `styles.css` unter `:root`:
 
 ## 🔗 Links
 
-- **Instagram**: https://www.instagram.com/inklusion_tattoo/
+- **Instagram**: https://www.instagram.com/inklusion_hille/
 - **Adresse**: Josef-Schuchardt-Str. 12, 36151 Burghaun
 
 ## ✨ Entwickelt für INKlusion Tattoo
